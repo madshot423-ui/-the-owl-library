@@ -1,0 +1,121 @@
+/* The Owl Library - shared styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Georgia, 'Times New Roman', serif;
+  background: #faf6ef;
+  color: #2f3a3a;
+  line-height: 1.6;
+}
+
+/* Header + nav */
+header {
+  background: #2a7f7f;
+  color: #fff;
+  padding: 15px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 { font-size: 1.4rem; }
+nav a {
+  color: #e8f4f4;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 0.95rem;
+}
+nav a:hover, nav a.active { border-bottom: 2px solid #f2c14e; }
+
+main { padding: 40px 8%; max-width: 1100px; margin: auto; }
+h2 { color: #2a7f7f; margin-bottom: 15px; }
+
+/* Hero (home) */
+.hero {
+  background: #e8f4f4;
+  border-radius: 10px;
+  padding: 50px 30px;
+  text-align: center;
+  margin-bottom: 40px;
+}
+.hero p { margin: 10px 0 20px; }
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  background: #2a7f7f;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+.btn:hover { background: #226666; }
+
+/* Product grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: #fff;
+  border: 1px solid #e3ddd0;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+.card .cover {
+  width: 60px;
+  height: 84px;
+  margin: 0 auto 12px;
+  border-radius: 3px 6px 6px 3px;
+  border-left: 6px solid rgba(0,0,0,0.2);
+}
+.cover.red { background: #a34a4a; }
+.cover.green { background: #4a7f5a; }
+.cover.blue { background: #4a6a8f; }
+.cover.orange { background: #c07a3a; }
+.cover.black { background: #4a4a52; }
+.cover.purple { background: #6f5a8f; }
+.card .price { color: #b8860b; font-weight: bold; margin: 8px 0; }
+
+/* About page */
+.about-box {
+  background: #fff;
+  border: 1px solid #e3ddd0;
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+/* Contact form */
+form { max-width: 500px; }
+label { display: block; margin: 12px 0 4px; }
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cfc7b5;
+  border-radius: 6px;
+  background: #fffdf8;
+  font-family: inherit;
+}
+textarea { height: 120px; }
+form .btn { margin-top: 15px; }
+
+/* Cart table */
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { padding: 12px; border-bottom: 1px solid #e3ddd0; text-align: left; }
+th { background: #e8f4f4; color: #226666; }
+.total { text-align: right; font-weight: bold; }
+
+/* Footer */
+footer {
+  background: #2f3a3a;
+  color: #cfc7b5;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}

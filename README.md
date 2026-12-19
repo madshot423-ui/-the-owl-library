@@ -1,6 +1,6 @@
 # The Owl Library
 
-A small static website for a book library, built with HTML and CSS.
+A small static website for a book library, built with HTML, CSS and JavaScript.
 
 ## Pages
 
@@ -9,7 +9,8 @@ A small static website for a book library, built with HTML and CSS.
 - `about.html` — About
 - `cart.html` — Cart
 - `contact.html` — Contact
-- `style.css` — Shared styles
+- `style.css` — Shared styles for every page
+- `cart.js` — Working cart saved in the browser (localStorage): add, remove, quantities and total
 
 ## Run locally
 

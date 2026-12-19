@@ -3,14 +3,14 @@
 
 body {
   font-family: Georgia, 'Times New Roman', serif;
-  background: #faf6ef;
-  color: #2f3a3a;
+  background: #fff6e0;
+  color: #181830;
   line-height: 1.6;
 }
 
 /* Header + nav */
 header {
-  background: #2a7f7f;
+  background: #390f62;
   color: #fff;
   padding: 15px 8%;
   display: flex;
@@ -19,19 +19,19 @@ header {
 }
 header h1 { font-size: 1.4rem; }
 nav a {
-  color: #e8f4f4;
+  color: #f3edf8;
   text-decoration: none;
   margin-left: 20px;
   font-size: 0.95rem;
 }
-nav a:hover, nav a.active { border-bottom: 2px solid #f2c14e; }
+nav a:hover, nav a.active { border-bottom: 2px solid #f0b030; }
 
 main { padding: 40px 8%; max-width: 1100px; margin: auto; }
-h2 { color: #2a7f7f; margin-bottom: 15px; }
+h2 { color: #390f62; margin-bottom: 15px; }
 
 /* Hero (home) */
 .hero {
-  background: #e8f4f4;
+  background: #f3edf8;
   border-radius: 10px;
   padding: 50px 30px;
   text-align: center;
@@ -42,7 +42,7 @@ h2 { color: #2a7f7f; margin-bottom: 15px; }
 /* Buttons */
 .btn {
   display: inline-block;
-  background: #2a7f7f;
+  background: #390f62;
   color: #fff;
   padding: 10px 22px;
   border-radius: 6px;
@@ -51,7 +51,7 @@ h2 { color: #2a7f7f; margin-bottom: 15px; }
   cursor: pointer;
   font-size: 0.95rem;
 }
-.btn:hover { background: #226666; }
+.btn:hover { background: #2a0c4d; }
 
 /* Product grid */
 .grid {
@@ -61,7 +61,7 @@ h2 { color: #2a7f7f; margin-bottom: 15px; }
 }
 .card {
   background: #fff;
-  border: 1px solid #e3ddd0;
+  border: 1px solid #e6ddeb;
   border-radius: 8px;
   padding: 20px;
   text-align: center;
@@ -73,18 +73,18 @@ h2 { color: #2a7f7f; margin-bottom: 15px; }
   border-radius: 3px 6px 6px 3px;
   border-left: 6px solid rgba(0,0,0,0.2);
 }
-.cover.red { background: #a34a4a; }
-.cover.green { background: #4a7f5a; }
-.cover.blue { background: #4a6a8f; }
-.cover.orange { background: #c07a3a; }
-.cover.black { background: #4a4a52; }
-.cover.purple { background: #6f5a8f; }
+.cover.red { background: #8a3a6a; }
+.cover.green { background: #5a6a9a; }
+.cover.blue { background: #6a4fa0; }
+.cover.orange { background: #c0902a; }
+.cover.black { background: #3a3a58; }
+.cover.purple { background: #8a6cc0; }
 .card .price { color: #b8860b; font-weight: bold; margin: 8px 0; }
 
 /* About page */
 .about-box {
   background: #fff;
-  border: 1px solid #e3ddd0;
+  border: 1px solid #e6ddeb;
   border-radius: 8px;
   padding: 25px;
   margin-bottom: 20px;
@@ -96,9 +96,9 @@ label { display: block; margin: 12px 0 4px; }
 input, textarea {
   width: 100%;
   padding: 10px;
-  border: 1px solid #cfc7b5;
+  border: 1px solid #aca6b0;
   border-radius: 6px;
-  background: #fffdf8;
+  background: #fffaf0;
   font-family: inherit;
 }
 textarea { height: 120px; }
@@ -106,16 +106,34 @@ form .btn { margin-top: 15px; }
 
 /* Cart table */
 table { width: 100%; border-collapse: collapse; background: #fff; }
-th, td { padding: 12px; border-bottom: 1px solid #e3ddd0; text-align: left; }
-th { background: #e8f4f4; color: #226666; }
+th, td { padding: 12px; border-bottom: 1px solid #e6ddeb; text-align: left; }
+th { background: #f3edf8; color: #2a0c4d; }
 .total { text-align: right; font-weight: bold; }
 
 /* Footer */
 footer {
-  background: #2f3a3a;
-  color: #cfc7b5;
+  background: #181830;
+  color: #aca6b0;
   text-align: center;
   padding: 15px;
   margin-top: 40px;
   font-size: 0.9rem;
 }
+
+
+/* Cart count in nav */
+.cart-count { background:#f0b030; color:#181830; border-radius:999px; padding:1px 7px; font-size:.8rem; font-weight:bold; }
+.remove-btn { background:none; border:none; color:#8a3a6a; cursor:pointer; font:inherit; text-decoration:underline; }
+.empty-cart { background:#fff; border:1px solid #e6ddeb; border-radius:8px; padding:25px; text-align:center; }
+.added-msg { color:#390f62; font-weight:bold; min-height:1.6em; text-align:center; }
+
+/* Small screens: stack header, wrap nav, shrink table text */
+@media (max-width: 640px) {
+  header { flex-direction: column; gap: 10px; text-align: center; }
+  nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 16px; }
+  nav a { margin-left: 0; }
+  main { padding: 28px 5%; }
+  .hero { padding: 35px 18px; }
+  th, td { padding: 9px 6px; font-size: .92rem; }
+}
+
